@@ -1,0 +1,110 @@
+/* ══════════════════════════════════════
+   BAUCAN EVENTOS — CSS
+   Estilo: Pasteles Vivos, limpio y pulcro
+   ══════════════════════════════════════ */
+:root {
+  --blanco: #ffffff;
+  --fondo-suave: #fffafb; 
+  --principal: #ff9ebd; 
+  --principal-hover: #ff7aa5;
+  --secundario: #cba171; 
+  --secundario-hover: #b88d5e;
+  --texto: #555555;
+  --titulos: #2d2d2d;
+  
+  --radio: 16px;
+  --sombra-suave: 0 8px 30px rgba(0,0,0,.06);
+  --borde-delicado: 1px solid #f2f2f2;
+}
+
+*,*::antes,*::despué{tamaño de caja:antes,*::despué{tamaño de caja:border-box;margen:0;rellenón:relleno:0border-box}box-sizing:border-box;margen:0;acolchado:0;acolchado
+html{comportamiento de despliegue: suave; relleno superior: {comportamiento de despliegue: suave; relleno superior: 20margen;}} padding-top: 2020pxbox-dimensionamiento} 
+cuervo{{familia de fuentes:'Inter',sistema-ui,sistema-ui,sans-serif;color:varfamilia de fuentes--texto);fondo:colorpadding-top--blanco);altura de línea:1.6;;}1.6'Inter',sistema-ui,:var(--texto);(--blanco);altura de línea:--texto);fondo:color(--blanco);altura de línea: 1,6;altura de línea
+1,6 mg{pantalla:bloque;ancho máximo:pantalla:bloque;ancho máximo:100%;0%10:bloque;ancho máximo:100%;}
+a{{color:heredar;decoración de texto:ninguno;}color:heredar;decoración de texto:ninguno;}
+
+decoración de texto@importar:ninguno;}url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"@importar;url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"url;
+
+h1,h2,h3{familia de fuentes:{familia de fuentes:'Exhibición de Playfair',Georgia,serif;altura de línea:1.25;color:var1.2););}familia de fuentes:'Exhibición de Playfair',Georgia,serif;altura de línea:1.25;color::var(--titulos);}1.2color);}
+h1{tamaño de fuente:{tamaño de fuente:1,8 rem(1,8rem,6vw,3,2rem);peso de fuente:3.2rem;}tamaño de fuente:1,8 rem(1.8rem,6vw,3.2rem);3.2rem6vw:50font-weight}
+h2{tamaño de fuente:{tamaño de fuente:1,5 rem(1,5rem,4vw,2,2rem);peso de fuente:2.2rem;}50:1,5 rem(1,5rem,4vw,2,2rem);2.2remfont-peso:50font-weight}
+h3{tamaño de fuente:{tamaño de fuente:1.1rem;peso de fuente:700;;}701.1remfont-peso1.1rem70font-peso}
+p{tamaño de fuente: {tamaño de fuente: .95rem;5rem:var(--texto);peso de fuente: 400;;}40:var(--texto);(--texto);peso de fuente: --texto);font-weight:400;peso-fuente
+
+40.contenedorancho máximo:1100{ancho máximo:colormargen:0 automático;relleno:automático;relleno:0 24px11;}{ancho máximo:;}{11;margen:0 auto;relleno:0 margenauto;}
+sección{Relleno:{relleno:aclamado80px 0;}}relleno:80aclamado80px;}
+.cabeza de sección{alineación de texto:centro;margen inferior:alineación de textomargen inferior;}{alineación de texto:centro;margen inferior:;}{margen inferior;}
+.típulo de sección{margen inferior:margen inferior12px; familia de fuentes:'Exhibición de Playfair',serif;}{margen inferior:;}{12px; familia de fuentes:'Exhibición de Playfair',serif;}
+serif{tamaño-de-fuente:1.05rem;color:varón-subtípulo{tamaño-de-fuente:--texto);}{tamaño de fuente:1.05rem;color:var(--texto);}
+.hide-mobile{pantalla:ninguna;}{visualizar:ninguno;}
+
+/* ── NAV FLOTANTE TIPO PÍLDORA ── */
+.nav-wrapper{ posición: fija; arriba:  { posición: fija; arriba: ninguno; izquierda: 0; derecha: derecha: 0; Índice z: ; Relleno: 1016px16pxninguno; }posición: posición; eventos de puntero: ninguno; }fijo;}derecha: 0; índice z: 1000; relleno10acolchado; eventos de puntero: ninguno; }
+ninguno{ eventos de puntero: automático; ancho máximo: 1000eventos de puntero; } automático; fondo: ; fondo: 25(255,255,255,0,920,9nav { eventos de puntero: automático; ancho máximo: 25(12px12px; relleno: 12px12px99); filtro de fondo: 
+.nav-logo{familia de fuentes:'Exhibición de Playfair',serif;color:var(--titulos);tamaño de fuente:1.4rem;peso de fuente:700;espaciado entre letras:0.5px;}{familia de fuentes:'Exhibición de Playfair',serif;color:var(--titulos);tamaño de fuente:1.4rem;font-weight:700;espaciado entre letras:0,5px;}
+0,5px
+var
+24px
+.nav-link
+color
+.nav-ig
+color
+.nav-cta:hover{fondo:var(--secundario-hover); transformar: traduciry(-2px);}:hover{fondo:var(--secundario-hover); transformar: traducirY(-2px);}
+
+/* ── HÉROE CON FONDO ELEGANTE ── */
+/* ── HÉROE CON FONDO ELEGANTE ── */{ posición: relativo; alineación de texto:centro; acolchado:140px 0 100px; imagen de fondo: url('baucan2024-20260621-0005.jpg'); tamaño de fondo: cubrir; posición de fondo: centro; archivo adjunto de fondo: scroll; margin-top: -20px; }
+-20px
+.héroe .contenedor { posición: relativa; índice z: 2; } .contenedor { posición: relativo; índice z: 2; }
+.ceja de héroe
+.héroe h1{margen inferior:20px;} h1{margen inferior:20px;}
+20px
+var
+1.7
+.btn-primaria
+.btn-primaria
+.btn-secundaria
+.btn secundario
+
+/* ── SERVICIOS ── */
+var
+.parque-grid
+.parque-item
+.parque-item
+.parque-icon
+
+/* ── PRODUCTOS CON CARRUSEL ── */
+.productos { fondo: var(--fondo-suave); borde superior: var(--borde-delicado); } { antecedentes: var(--fondo-suave); borde superior: var(--borde-delicado); }
+var
+32px
+.tarjeta de producción:hover { transformar: traducirY(-4px); }:hover { transformar: traducirY(-4px); }
+
+.prod-carousel
+.carrusel-pista
+.carrusel-track
+.carrusel-flechapx; altura: 36px; radio de borde: 50%; cursor: puntero; mostrar: flex; alinear elementos: centro; justificar-contenido: centro; tamaño de fuente: 16px; color: var(--titulos); transiție: fondo 0,2 s, color 0,2 s; sombra de caja: 0 2px 6px rgba(0,0,0,0.1); }
+.carrusel-flecha
+.carrusel-flecha
+.carrusel-flecha
+
+10px
+var
+.btn-prod-wapx sólido #25d366; radio de borde: 12px; transiție: todos 0,2 s de facilidad; cursor: puntero; }
+.btn-prod-wa
+
+/* ── WIDGET GALERÍA ── */
+.galer
+
+/* ── PASTEL DE PÁGINA ── */
+pie de página{fondo:
+
+/* ══════════════════════════
+   ESCRITORIO — 768px+
+   ══════════════════════════ */
+@medios(ancho mínimo:768px){(ancho mínimo:768px){
+  .hide-mobile{pantalla:flex!importantee;}.hide-mobile{visualizar:flex!importante;}
+  .héroe{relleno:180px 0 130px;}.héroe{acolchado:180px 0 130px;}
+  .parque-grid{columnas de plantilla de cuadrícula:repetir(4,1fr);}.parque-grid{columnas de plantilla de cuadrícula:repetir(4,1fr);}
+  .prod-grid {columnas-plantilla-cuadrícula:repetitir(2,1fr);}.prod-grid {columnas de plantilla de cuadrícula:repetir(2,1fr);}
+  .imagen de pista de carrusel {alta: 300px;}.imagen de pista de carrusel {altura: 300px;}
+}
+@media(preferencia-movimiento-reducido:reducir)(prefiere movimiento reducido:reducir){*{transición:ninguna!importantee;}transición:ninguno!importante;}}
