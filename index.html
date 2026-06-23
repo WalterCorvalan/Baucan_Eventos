@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baucan Eventos — Ambientación y Alquileres</title>
+  <meta name="description" content="Alquiler de gazebos, livings, estufas hongo y diseño de candy bars para eventos inolvidables." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV FLOTANTE Y MODERNO -->
+  <div class="nav-wrapper">
+    <nav>
+      <div class="nav-logo">
+        <span>Baucan</span> Eventos
+      </div>
+      <div class="nav-right">
+        <a href="#productos" class="nav-link hide-mobile">Productos</a>
+        <a href="#galeria" class="nav-link hide-mobile">Galería</a>
+        <a href="https://www.instagram.com/baucan2024" target="_blank" class="nav-ig" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </a>
+        <a href="https://wa.me/5491164767402" target="_blank" class="nav-cta">Contactar</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-eyebrow">Momentos únicos, espacios soñados</div>
+      <h1>Detalles que hacen<br><em>la diferencia</em></h1>
+      <p class="hero-desc">Nos especializamos en el alquiler de mobiliario impecable, estufas, diseño de candy bars temáticos y ambientación delicada para que tu evento llene de vida el lugar.</p>
+      <div class="hero-btns">
+        <a href="#productos" class="btn-primary">Ver nuestros productos</a>
+        <a href="catalogo.pdf" download class="btn-secondary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 6px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          Descargar Lista de Precios
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- SERVICIOS RAPIDOS -->
+  <section class="porque">
+    <div class="container porque-grid">
+      <div class="porque-item"><div class="porque-icon">🎪</div><h3>Gazebos y Livings</h3><p>Estructuras impecables y confort en ecocuero blanco.</p></div>
+      <div class="porque-item"><div class="porque-icon">🌸</div><h3>Candy Bar</h3><p>Mesas temáticas, alzadas llenas de color y fondos de ensueño.</p></div>
+      <div class="porque-item"><div class="porque-icon">🔥</div><h3>Estufas Hongo</h3><p>Climatización elegante para eventos al aire libre o semicubiertos.</p></div>
+      <div class="porque-item"><div class="porque-icon">✨</div><h3>Ambientación</h3><p>Detalles luminosos en globos, arreglos y mobiliario a medida.</p></div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE PRODUCTOS -->
+  <section class="productos" id="productos">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Nuestros Productos</h2>
+        <p class="section-subtitle">Conocé en detalle todo lo que tenemos para tu evento</p>
+      </div>
+
+      <div class="prod-grid">
+        
+        <!-- Livings -->
+        <div class="prod-card">
+          <div class="prod-carousel">
+            <div class="carousel-track" id="track-prod-1">
+              <img src="baucan2024-20260621-0005.jpg" alt="Juego de Living 1" loading="lazy">
+              <img src="baucan2024-20260621-0004.jpg" alt="Juego de Living 2" loading="lazy">
+            </div>
+            <button class="carousel-arrow prev" onclick="moverCarrusel('track-prod-1', -1)">&#10094;</button>
+            <button class="carousel-arrow next" onclick="moverCarrusel('track-prod-1', 1)">&#10095;</button>
+          </div>
+          <div class="prod-info">
+            <h3>Livings Blancos en Ecocuero</h3>
+            <p>Juegos de living impecables compuestos por sillones y puffs. Ideales para brindar comodidad y estilo en eventos al aire libre o salones.</p>
+            <a href="https://wa.me/5491164767402?text=Hola,%20quisiera%20consultar%20disponibilidad%20y%20precios%20de%20los%20Livings%20Blancos." target="_blank" class="btn-prod-wa">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="margin-right:6px;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              Consultar disponibilidad
+            </a>
+          </div>
+        </div>
+
+        <!-- Candy Bar -->
+        <div class="prod-card">
+          <div class="prod-carousel">
+            <div class="carousel-track" id="track-prod-2">
+              <img src="baucan2024-20260621-0006.jpg" alt="Candy Bar 1" loading="lazy">
+              <img src="baucan2024-20260621-0002.jpg" alt="Candy Bar 2" loading="lazy">
+              <img src="baucan2024-20260621-0007.jpg" alt="Candy Bar 3" loading="lazy">
+            </div>
+            <button class="carousel-arrow prev" onclick="moverCarrusel('track-prod-2', -1)">&#10094;</button>
+            <button class="carousel-arrow next" onclick="moverCarrusel('track-prod-2', 1)">&#10095;</button>
+          </div>
+          <div class="prod-info">
+            <h3>Fondos y Alzadas para Candy Bar</h3>
+            <p>Mobiliario temático, cilindros, paneles de fondo y alzadas en tonos pasteles para que tu mesa dulce sea el centro de atención.</p>
+            <a href="https://wa.me/5491164767402?text=Hola,%20quisiera%20consultar%20disponibilidad%20y%20precios%20para%20Candy%20Bar." target="_blank" class="btn-prod-wa">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="margin-right:6px;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              Consultar disponibilidad
+            </a>
+          </div>
+        </div>
+
+        <!-- Gazebos -->
+        <div class="prod-card">
+          <div class="prod-carousel">
+            <div class="carousel-track" id="track-prod-3">
+              <img src="baucan2024-20260621-0004.jpg" alt="Gazebos 1" loading="lazy">
+              <img src="baucan2024-20260621-0005.jpg" alt="Gazebos 2" loading="lazy">
+            </div>
+            <button class="carousel-arrow prev" onclick="moverCarrusel('track-prod-3', -1)">&#10094;</button>
+            <button class="carousel-arrow next" onclick="moverCarrusel('track-prod-3', 1)">&#10095;</button>
+          </div>/div>
+          <div clase="información de producción">div class="prod-info">
+            <h3>Estructuras de Gazebos</h3>h3>Gazebos Eestructurales</h3>
+            <p>Estructuras de gazebos blancas, limpias y firmes. Perfectas para crear espacios técnicos y protegidos con una estética muy cuidada.</p>p>Estructuras de gazebos blancas, limpias y firmes. Perfectas para crear espacios técnicos y protegidos con una estética muy cuidada.</p>
+            <a href="https://wa.me/5491164767402?text=Hola,%20quisiera%20consultar%20disponibilidad%20y%20precios%20de%20los%20Gazebos." objetivo="_en blanco" clase="btn-prod-wa">a href="https://wa.me/5491164767402?text=Hola,%20quisiera%20consultar%20disponibilidad%20y%20precios%20de%20los%20Gazebos." target="_blank" class="btn-prod-wa">
+              <svg ancho="16" alto="16" viewBox="0 0 24 24" relleno="color real" estilo="margen derecho:6px;"><ruta d=t="16" viewBox="0 0 24 24" fill="currentColor" style="margin-right:6px;"><camino d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-16" height="16" viewBox="0 0 24 24" fill="currentColor" style="margin-right:6px;"><path d=6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              Consultar disponibilidadConsultar disponibilidad
+            </a>/a>
+          </div>/div>
+        </div>/div>
+
+        <!-- Estufas (NUEVO) -->!-- Estufas (NUEVO) -->
+        <div clase="tarjeta de producción">div class="tarjeta de producción">
+          <div clase="carrusel de producción">div class="carrusel de producción">
+            <div clase="pista de carrusel" id="track-prod-4">div class="carrusel-track" id="track-prod-4">
+              <img src="https://via.placeholder.com/400x300?text=Estufa+Hongo+1" alt="Estufa Hongo Garrafera 1" cargando="perezoso">img src="https://via.placeholder.com/400x300?text=Estufa+Hongo+1" alt="Estufa Hongo Garrafera 1" cargando="perezoso">
+              <img src="https://via.placeholder.com/400x300?text=Estufa+Hongo+2" alt="Estufa Hongo Garrafera 2" cargando="perezoso">img src="https://via.placeholder.com/400x300?text=Estufa+Hongo+2" alt="Estufa Hongo Garrafera 2" cargando="perezoso">
+            </div>/div>
+            <botón clase="carrusel-flecha prev" onclick="carrusel motor('track-prod-4', -1)">&#10094;</botón>botón class="carrusel-flecha prev" onclick="moverCarrusel('track-prod-4', -1)">&#10094;</botón>
+            <botón clase="flecha de carrusel siguiente" onclick="carrusel motor('track-prod-4', 1)">&#10095;</botón>botón class="flecha de carrusel siguiente" onclick="moverCarrusel('track-prod-4', 1)">&#10095;</botón>
+          </div>/div>
+          <div clase="información de producción">div class="prod-info">
+            <h3>Estufas Hongo Garraferas</h3>h3>Estufas Hongo Garraferas</h3>
+            <p>Ideales para calefaccionar espacios abiertos o semicubiertos. Mantené a tus invitados cubiertos y compañeros con un fuego elegante que se adapta a cual evento.</p>p>Ideales para calefaccionar espacios abiertos o semicubiertos. Mantené a tus invitados cálidos y compañeros con un enfermedad elegante que se adapta a cual evento.</p>
+            <a href="https://wa.me/5491164767402?text=Hola,%20quisiera%20consultar%20disponibilidad%20y%20precios%20del%20alquiler%20de%20Estufas%20Hongo." objetivo="_en blanco" clase="btn-prod-wa">a href="https://wa.me/5491164767402?text=Hola,%20quisiera%20consultar%20disponibilidad%20y%20precios%20del%20alquiler%20de%20Estufas%20Hongo." target="_blank" class="btn-prod-wa">
+              <svg ancho="16" alto="16" viewBox="0 0 24 24" relleno="color real" estilo="margen derecho:6px;"><ruta d=t="16" viewBox="0 0 24 24" fill="currentColor" style="margin-right:6px;"><camino d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-16" height="16" viewBox="0 0 24 24" fill="currentColor" style="margin-right:6px;"><path d=6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              Consultar disponibilidadConsultar disponibilidad
+            </a>/a>
+          </div>/div>
+        </div>/div>
+
+      </div>/div>
+    </div>/div>
+  </sección>/sección>
+
+  <!-- GALERÍA AUTOMATIZADA CON WIDGET DE INSTAGRAM (CMS) -->!-- GALERÍA AUTOMATIZADA CON WIDGET DE INSTAGRAM (CMS) -->
+  <sección clase="galería" id="galería">sección class="galeria" id="galeria">
+    <div class="contenedor">div class="container">
+      <div class="cabeza de sección">div class="section-head">
+        <h2 class="section-title">Nuestros Montajes</h2>h2 class="section-title">Nuestros Montajes</h2>
+        <p class="section-subtitle">Mirá nuestros últimos eventos actualizados directamente desde Instagram</p>p class="section-subtitle">Mirá nuestros últimos eventos actualizados directamente desde Instagram</p>
+      </div>/div>
+
+      <!-- WIDGET ELFSIGHT -->!-- ELFSIGHT WIDGET -->
+      <script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
+      <!-- IMPORTANTE: Reemplazá 'TU-ID-AQUI' por la ID alfanumérica que te da Elfsight -->!-- IMPORTANTE: Reemplazá 'TU-ID-AQUI' por la ID alfanumérica que te da Elfsight -->
+      <div class="elfsight-app-TU-ID-AQUI" data-elfsight-app-lazy></div>div class="elfsight-app-TU-ID-AQUI" data-elfsight-app-lazy></div>
+      
+    </div>/div>
+  </sección>/section>
+
+  <!-- PIE DE PÁGINA -->!-- FOOTER -->
+  <pie de página>footer>
+    <div class="contenedor">div class="container">
+      <p>✨ Eventos Baucanos · Ambiente y Móvil</p>p>✨ Baucan Eventos · Ambientación y Mobiliario</p>
+    </div>/div>
+  </pie de página>/footer>
+
+  <script src="script.js"></script>script src="script.js"></script>
+</cuerpo>/body>
+</html>/html>
